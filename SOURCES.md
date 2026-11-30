@@ -5,7 +5,7 @@ Every story in `entry.png` happened, or was first reported, on Sunday
 as reported by the source named in parentheses on the image.
 
 ## Europe
-1. Spain votes in snap election — Reuters / DW
+1. PP wins snap election; Sánchez concedes — Reuters
 2. Albania police clash with protesters — Qatar Tribune
 3. Putin commissions nuclear-powered submarine — Qatar Tribune
 4. OPEC+ ministers meet — Reuters
@@ -43,7 +43,7 @@ as reported by the source named in parentheses on the image.
 28. Hackers breached US Air Force cloud — Reuters / AFP
 
 ## Sport
-29. Davis Cup final today: Spain v Italy — Reuters
+29. Italy beat Spain 2-1 to win fourth straight Davis Cup — Reuters / ATP
 30. Real Madrid lose; Man Utd thrashed 4-0 — NDTV
 31. India struggle in 2nd Test v New Zealand — NDTV
 
