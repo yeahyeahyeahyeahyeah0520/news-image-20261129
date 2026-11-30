@@ -22,8 +22,8 @@ def font(path, size):
 
 # (region, headline, summary, source)
 STORIES = [
-    ("EUROPE", "Spain votes in snap election today",
-     "Polls 09:00-20:00 CET, 38.7m voters, 350 seats; PP and Vox lead the polls.", "Reuters"),
+    ("EUROPE", "PP wins Spain election; Sánchez concedes",
+     "PP 134 seats, PSOE 115, Vox 53; right bloc clears 176-seat majority.", "Reuters"),
     ("EUROPE", "Albania police clash with protesters",
      "Thousands rally against the government in Tirana; police and protesters clash.", "Qatar Tribune"),
     ("EUROPE", "Putin commissions nuclear submarine",
@@ -78,8 +78,8 @@ STORIES = [
      "A tribunal rejects Argentina's request to stop UK oil activity off the Falklands.", "WH News"),
     ("AMERICAS", "Hackers breached US Air Force cloud",
      "Reuters: Cloud One, the Air Force's flagship cloud, was breached; Pentagon says systems secure.", "Reuters"),
-    ("SPORT", "Davis Cup final today: Spain v Italy",
-     "Spain beat Great Britain 2-0; Italy beat Czechia 2-1. Final in Bologna on Sunday.", "Reuters"),
+    ("SPORT", "Italy beat Spain to win 4th straight Davis Cup",
+     "Italy win 2-1 in Bologna; Musetti/Vavassori take the deciding doubles 6-2, 7-5.", "Reuters"),
     ("SPORT", "Real Madrid lose; Man Utd thrashed 4-0",
      "Alaves beat Real 2-1, Bellingham sent off for diving; Brentford rout Man Utd 4-0.", "NDTV"),
     ("SPORT", "India struggle in 2nd Test v New Zealand",
@@ -129,9 +129,9 @@ def main():
     y = 110
     d.rectangle([mx, y, W - mx, y + 70], fill=(255, 248, 220), outline=(180, 140, 40), width=2)
     d.text((mx + 12, y + 6), "LEAD  •  EUROPE", font=font(SANS_B, 11), fill=(146, 28, 28))
-    d.text((mx + 12, y + 22), "Spain votes in a snap general election today",
+    d.text((mx + 12, y + 22), "PP wins Spain's snap election; Sánchez concedes",
            font=font(SANS_B, 20), fill=(11, 42, 74))
-    d.text((mx + 12, y + 48), "38.7 million voters, 350 seats, 176 for a majority — PP and Vox lead the polls.",
+    d.text((mx + 12, y + 48), "PP 134 seats, PSOE 115, Vox 53 — PP and Vox clear the 176-seat majority; Feijóo set to be prime minister.",
            font=font(SANS, 11), fill=(40, 40, 40))
     y += 82
     # Columns: whole regions per column, balanced by count.
